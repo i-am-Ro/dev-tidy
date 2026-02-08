@@ -1,6 +1,6 @@
 {
   "name": "dev-tidy",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "CLI tool to clean and optimize JavaScript/TypeScript projects by removing unused files, dead code, and organizing imports.",
   "main": "index.js",
   "bin": {
