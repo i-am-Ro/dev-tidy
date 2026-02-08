@@ -1,0 +1,39 @@
+{
+  "name": "dev-tidy",
+  "version": "1.0.1",
+  "description": "CLI tool to clean and optimize JavaScript/TypeScript projects by removing unused files, dead code, and organizing imports.",
+  "main": "index.js",
+  "bin": {
+    "dev-tidy": "./bin/dev-tidy.js"
+  },
+  "keywords": [
+    "cli",
+    "developer-tools",
+    "cleanup",
+    "dead-code",
+    "unused-files",
+    "javascript",
+    "typescript",
+    "code-quality"
+  ],
+  "author": "Rohit Mondal",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-i-am-Ro/dev-tidy"
+  },
+  "bugs": {
+    "url": "https://github.com/your-i-am-Ro/dev-tidy/issues"
+  },
+  "homepage": "https://github.com/your-i-am-Ro/dev-tidy#readme",
+  "scripts": {
+    "test": "echo \"No tests yet\""
+  },
+  "dependencies": {
+    "@babel/generator": "^7.28.6",
+    "@babel/parser": "^7.28.5",
+    "@babel/traverse": "^7.28.5",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.2"
+  }
+}
