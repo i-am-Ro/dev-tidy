@@ -1,6 +1,6 @@
 {
   "name": "dev-tidy",
-  "version": "1.0.2",
+  "version": "1.0.1",
   "description": "CLI tool to clean and optimize JavaScript/TypeScript projects by removing unused files, dead code, and organizing imports.",
   "main": "index.js",
   "bin": {
@@ -20,12 +20,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-i-am-Ro/dev-tidy"
+    "url": "https://github.com/i-am-Ro/dev-tidy"
   },
   "bugs": {
-    "url": "https://github.com/your-i-am-Ro/dev-tidy/issues"
+    "url": "https://github.com/i-am-Ro/dev-tidy/issues"
   },
-  "homepage": "https://github.com/your-i-am-Ro/dev-tidy#readme",
+  "homepage": "https://github.com/i-am-Ro/dev-tidy#readme",
   "scripts": {
     "test": "echo \"No tests yet\""
   },
