@@ -14,7 +14,7 @@ async function scanProject(options) {
   const projectPath = options.path || ".";
   const files = scanFiles(projectPath);
 
-  // 👇 treat entry files as used (VERY IMPORTANT)
+  //  treat entry files as used (VERY IMPORTANT)
   const entryFiles = ["index.js", "main.js", "app.js"];
 
   /* -------------------- UNUSED FILES -------------------- */
@@ -27,12 +27,12 @@ async function scanProject(options) {
       console.log(chalk.yellow("\nUnused files:"));
       unused.forEach((f) => console.log("  ", chalk.gray(path.basename(f))));
 
-      // 🧪 DRY RUN MODE
+      //  DRY RUN MODE
       if (options.dryRun) {
         console.log(chalk.cyan("\n[Dry Run] No files were deleted."));
       }
 
-      // 💥 DELETE MODE (explicit)
+      //  DELETE MODE (explicit)
       if (options.deleteUnused) {
         console.log(chalk.red("\nDeleting unused files:"));
         unused.forEach((file) => {
@@ -41,7 +41,7 @@ async function scanProject(options) {
         });
       }
 
-      // ⚠️ Safety notice
+      //  Safety notice
       if (!options.dryRun && !options.deleteUnused) {
         console.log(
           chalk.yellow(
@@ -120,7 +120,7 @@ async function scanProject(options) {
 
 
   /* -------------------- SUMMARY -------------------- */
-  // 🧹 Remove deleted files from summary
+  //  Remove deleted files from summary
   const existingFiles = files.filter((f) => fs.existsSync(f));
 
   console.log(chalk.cyan("\nProject Summary:"));
